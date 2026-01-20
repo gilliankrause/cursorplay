@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic Web & Market Trends | Adobe Workshop 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800;900&display=swap');
+        
+        :root {
+            --adobe-red: #FA0F00;
+            --adobe-black: #000000;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+            overflow-x: hidden;
+        }
+
+        .adobe-red-bg { background-color: var(--adobe-red); }
+        .adobe-red-text { color: var(--adobe-red); }
+        .adobe-red-border { border-color: var(--adobe-red); }
+
+        .btn-adobe {
+            background-color: var(--adobe-red);
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        .btn-adobe:hover {
+            background-color: #d60d00;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(250, 15, 0, 0.2);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #000000, #FA0F00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Custom shape divider */
+        .custom-shape-divider-bottom-1704810000 {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+            transform: rotate(180deg);
+        }
+
+        .custom-shape-divider-bottom-1704810000 svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 100px;
+        }
+
+        .custom-shape-divider-bottom-1704810000 .shape-fill {
+            fill: #000000;
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-8 h-8 bg-[#FA0F00] flex items-center justify-center rounded-sm">
+                    <span class="text-white font-black text-xl">A</span>
+                </div>
+                <span class="text-xl font-black tracking-tighter">ADOBE <span class="font-normal text-gray-500">WORKSHOP</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-semibold text-sm uppercase tracking-wider">
+                <a href="#trends" class="hover:text-[#FA0F00] transition">Trends</a>
+                <a href="#teamwork" class="hover:text-[#FA0F00] transition">Teamwork</a>
+                <a href="#ask" class="hover:text-[#FA0F00] transition">Ask the Panel</a>
+            </div>
+            <a href="#ask" class="btn-adobe px-6 py-2 rounded-full text-sm font-bold shadow-lg">Register Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen pt-32 pb-20 relative flex items-center bg-black overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <div class="absolute top-[-10%] right-[-10%] w-[600px] h-[600px] bg-[#FA0F00] rounded-full blur-[120px]"></div>
+            <div class="absolute bottom-[-10%] left-[-10%] w-[400px] h-[400px] bg-gray-600 rounded-full blur-[100px]"></div>
+        </div>
+        
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-4xl">
+                <h2 data-aos="fade-up" class="text-[#FA0F00] font-black tracking-[0.2em] uppercase mb-4">Market Trends 2026</h2>
+                <h1 data-aos="fade-up" data-aos-delay="100" class="text-6xl md:text-8xl font-black text-white leading-none mb-8">
+                    EMBRACING THE <br><span class="adobe-red-text italic">AGENTIC WEB</span>
+                </h1>
+                <p data-aos="fade-up" data-aos-delay="200" class="text-xl text-gray-400 max-w-2xl leading-relaxed mb-10">
+                    Discover how autonomous AI agents are redefining digital experiences and how the future of teamwork involves seamless collaboration between human creativity and agentic intelligence.
+                </p>
+                <div data-aos="fade-up" data-aos-delay="300" class="flex flex-wrap gap-6">
+                    <a href="#ask" class="btn-adobe px-10 py-5 rounded-sm font-black text-lg uppercase tracking-widest shadow-2xl">Submit Your Question</a>
+                    <div class="flex items-center space-x-4 text-white">
+                        <div class="w-12 h-12 rounded-full border border-gray-700 flex items-center justify-center">
+                            <i data-lucide="play" class="fill-current text-[#FA0F00]"></i>
+                        </div>
+                        <span class="font-bold uppercase tracking-wider text-sm">Watch Prelude</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="custom-shape-divider-bottom-1704810000">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M1200 120L0 16.48 0 0 1200 0 1200 120z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Trends & Graphics Section -->
+    <section id="trends" class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-4xl font-black mb-8 leading-tight">Autonomous Agents: <br><span class="adobe-red-text italic">The New Web Standard</span></h2>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        The web is shifting from a static collection of pages to a dynamic network of task-oriented agents. These agents don't just find information; they execute complex workflows on your behalf.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="mt-1 w-10 h-10 bg-black text-white flex items-center justify-center rounded-lg flex-shrink-0">
+                                <i data-lucide="trending-up" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-black text-lg">Predictive Intelligence</h4>
+                                <p class="text-gray-500">Anticipating market shifts before they occur through real-time data ingestion.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <div class="mt-1 w-10 h-10 bg-[#FA0F00] text-white flex items-center justify-center rounded-lg flex-shrink-0">
+                                <i data-lucide="zap" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-black text-lg">Hyper-Personalization</h4>
+                                <p class="text-gray-500">Every user journey is unique, crafted in milliseconds by specialized agents.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left" class="relative">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-gray-50 p-8 rounded-2xl border-b-4 border-[#FA0F00] transform translate-y-8 shadow-xl">
+                            <i data-lucide="layers" class="w-12 h-12 text-[#FA0F00] mb-4"></i>
+                            <h3 class="text-4xl font-black mb-2">85%</h3>
+                            <p class="font-bold text-gray-500 uppercase text-xs tracking-widest">Efficiency Increase</p>
+                        </div>
+                        <div class="bg-black p-8 rounded-2xl border-b-4 border-gray-600 shadow-xl text-white">
+                            <i data-lucide="users" class="w-12 h-12 text-white mb-4"></i>
+                            <h3 class="text-4xl font-black mb-2">12x</h3>
+                            <p class="font-bold text-gray-400 uppercase text-xs tracking-widest">Faster Team Output</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teamwork & Collaboration Section -->
+    <section id="teamwork" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 data-aos="fade-up" class="text-5xl font-black mb-16 italic">Human Creativity + <span class="adobe-red-text">Agentic Scale</span></h2>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div data-aos="zoom-in" class="p-10 glass-card rounded-3xl">
+                    <div class="w-16 h-16 bg-white shadow-lg rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="cpu" class="text-[#FA0F00] w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-black mb-4">Core Automation</h3>
+                    <p class="text-gray-500">Agents handle the repetitive, freeing your team for strategic thinking.</p>
+                </div>
+                <div data-aos="zoom-in" data-aos-delay="100" class="p-10 bg-black text-white rounded-3xl shadow-2xl">
+                    <div class="w-16 h-16 bg-[#FA0F00] shadow-lg rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="share-2" class="text-white w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-black mb-4">Fluid Collaboration</h3>
+                    <p class="text-gray-300">Agents bridge the gap between departments, ensuring perfect information flow.</p>
+                </div>
+                <div data-aos="zoom-in" data-aos-delay="200" class="p-10 glass-card rounded-3xl">
+                    <div class="w-16 h-16 bg-white shadow-lg rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="shield" class="text-[#FA0F00] w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-black mb-4">Trust & Governance</h3>
+                    <p class="text-gray-500">Robust teamwork frameworks for secure agent-to-human handoffs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Question Submission Form -->
+    <section id="ask" class="py-24 relative overflow-hidden bg-white">
+        <div class="absolute right-0 top-0 w-1/3 h-full bg-[#FA0F00]/5 -z-10"></div>
+        <div class="container mx-auto px-6">
+            <div class="max-w-5xl mx-auto flex flex-col lg:flex-row items-center gap-20">
+                <div data-aos="fade-right" class="lg:w-1/2">
+                    <h2 class="text-6xl font-black mb-8 leading-tight">Ask Our <br><span class="adobe-red-text italic">Panel Experts</span></h2>
+                    <p class="text-xl text-gray-600 mb-10 leading-relaxed">
+                        What's on your mind? Submit your most burning questions about the Agentic Web, AI orchestration, or digital market trends. Our panel of Adobe experts will address them during the live session.
+                    </p>
+                    <div class="flex items-center space-x-6 text-sm font-black uppercase tracking-[0.2em] text-gray-400">
+                        <div class="flex -space-x-4">
+                            <div class="w-12 h-12 rounded-full border-4 border-white bg-gray-200 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=100&q=80" alt="Panelist">
+                            </div>
+                            <div class="w-12 h-12 rounded-full border-4 border-white bg-gray-300 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80" alt="Panelist">
+                            </div>
+                            <div class="w-12 h-12 rounded-full border-4 border-white bg-gray-400 overflow-hidden">
+                                <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=100&q=80" alt="Panelist">
+                            </div>
+                        </div>
+                        <span>+5 Adobe Experts</span>
+                    </div>
+                </div>
+                
+                <div data-aos="fade-left" class="lg:w-1/2 w-full">
+                    <div class="bg-black p-12 rounded-sm shadow-2xl relative">
+                        <div class="absolute top-0 right-0 p-4 opacity-10">
+                            <i data-lucide="message-square" class="w-32 h-32 text-white"></i>
+                        </div>
+                        <form action="#" class="space-y-6 relative z-10">
+                            <div>
+                                <label class="block text-gray-400 text-xs font-black uppercase tracking-[0.2em] mb-2">Your Name</label>
+                                <input type="text" placeholder="Gillian Krause" class="w-full bg-[#1A1A1A] border-l-4 border-[#FA0F00] text-white px-6 py-4 outline-none focus:bg-[#222] transition">
+                            </div>
+                            <div>
+                                <label class="block text-gray-400 text-xs font-black uppercase tracking-[0.2em] mb-2">Professional Email</label>
+                                <input type="email" placeholder="gkrause@adobe.com" class="w-full bg-[#1A1A1A] border-l-4 border-[#FA0F00] text-white px-6 py-4 outline-none focus:bg-[#222] transition">
+                            </div>
+                            <div>
+                                <label class="block text-gray-400 text-xs font-black uppercase tracking-[0.2em] mb-2">Your Topic</label>
+                                <select class="w-full bg-[#1A1A1A] border-l-4 border-[#FA0F00] text-white px-6 py-4 outline-none focus:bg-[#222] appearance-none cursor-pointer">
+                                    <option>Market Trends 2026</option>
+                                    <option>Agentic Web Design</option>
+                                    <option>Teamwork & Collaboration</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-gray-400 text-xs font-black uppercase tracking-[0.2em] mb-2">Your Question</label>
+                                <textarea rows="4" placeholder="How will agents redefine the role of the creative professional?" class="w-full bg-[#1A1A1A] border-l-4 border-[#FA0F00] text-white px-6 py-4 outline-none focus:bg-[#222] transition"></textarea>
+                            </div>
+                            <button type="submit" class="w-full btn-adobe py-5 font-black uppercase tracking-[0.3em] text-sm">Send to Panel</button>
+                        </form>
+                        <div class="mt-8 text-center">
+                            <button id="view-questions-btn" class="text-gray-500 hover:text-white text-xs font-black uppercase tracking-[0.2em] transition-colors flex items-center justify-center mx-auto space-x-2">
+                                <i data-lucide="list" class="w-4 h-4"></i>
+                                <span>View All Submitted Questions</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Questions Modal -->
+    <div id="questions-modal" class="fixed inset-0 z-[100] hidden overflow-y-auto">
+        <div class="flex items-center justify-center min-h-screen px-4 py-12">
+            <div class="fixed inset-0 bg-black/90 transition-opacity" id="close-modal-overlay"></div>
+            
+            <div class="relative bg-white w-full max-w-4xl rounded-sm shadow-2xl z-10 overflow-hidden transform transition-all">
+                <div class="bg-black text-white px-8 py-6 flex justify-between items-center border-b border-gray-800">
+                    <h3 class="text-2xl font-black uppercase tracking-tighter">Panel <span class="adobe-red-text">Queue</span></h3>
+                    <button id="close-modal-btn" class="text-gray-400 hover:text-white transition">
+                        <i data-lucide="x" class="w-8 h-8"></i>
+                    </button>
+                </div>
+                
+                <div class="p-8 max-h-[70vh] overflow-y-auto" id="modal-body">
+                    <!-- Questions will be loaded here -->
+                    <div class="flex flex-col items-center justify-center py-20 space-y-4">
+                        <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-[#FA0F00]"></div>
+                        <p class="text-gray-500 font-bold uppercase tracking-widest text-xs">Retrieving Questions...</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 px-8 py-4 border-t border-gray-100 flex justify-between items-center">
+                    <span id="question-count" class="text-xs font-black text-gray-400 uppercase tracking-widest">0 Questions Found</span>
+                    <button class="text-[#FA0F00] hover:text-black font-black text-xs uppercase tracking-widest flex items-center space-x-2 transition" onclick="loadQuestions()">
+                        <i data-lucide="refresh-cw" class="w-3 h-3"></i>
+                        <span>Refresh List</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-black text-white border-t border-gray-900">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center space-x-2">
+                <div class="w-6 h-6 bg-[#FA0F00] flex items-center justify-center rounded-sm">
+                    <span class="text-white font-black text-sm">A</span>
+                </div>
+                <span class="font-black tracking-tighter text-sm">ADOBE <span class="text-gray-500 font-normal">PANEL 2026</span></span>
+            </div>
+            <p class="text-gray-500 text-sm">&copy; 2026 Adobe Systems Inc. All Rights Reserved. Prepared for Workshop Participants.</p>
+            <div class="flex space-x-6 text-gray-400">
+                <a href="#" class="hover:text-white transition"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                <a href="#" class="hover:text-white transition"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+                <a href="#" class="hover:text-white transition"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Initialize AOS
+        AOS.init({
+            duration: 1200,
+            once: true,
+            offset: 100,
+            easing: 'ease-out-cubic'
+        });
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Form Submission and Persistence
+        const form = document.querySelector('form');
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const btn = form.querySelector('button');
+            const originalText = btn.innerText;
+            
+            // Gather data
+            const formData = {
+                name: form.querySelector('input[placeholder="Gillian Krause"]').value,
+                email: form.querySelector('input[placeholder="gkrause@adobe.com"]').value,
+                topic: form.querySelector('select').value,
+                question: form.querySelector('textarea').value
+            };
+
+            try {
+                // Send to local server
+                const response = await fetch('http://localhost:3000/submit-question', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(formData)
+                });
+
+                if (response.ok) {
+                    btn.innerText = 'QUESTION SAVED TO XML';
+                    btn.classList.replace('btn-adobe', 'bg-green-600');
+                    form.reset();
+                    setTimeout(() => {
+                        btn.innerText = originalText;
+                        btn.classList.replace('bg-green-600', 'btn-adobe');
+                    }, 3000);
+                } else {
+                    throw new Error('Failed to save');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                btn.innerText = 'SERVER ERROR - RUN SERVER.JS';
+                btn.classList.replace('btn-adobe', 'bg-orange-600');
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.classList.replace('bg-orange-600', 'btn-adobe');
+                }, 4000);
+            }
+        });
+
+        // Modal Logic
+        const questionsModal = document.getElementById('questions-modal');
+        const viewQuestionsBtn = document.getElementById('view-questions-btn');
+        const closeModalBtn = document.getElementById('close-modal-btn');
+        const closeModalOverlay = document.getElementById('close-modal-overlay');
+        const modalBody = document.getElementById('modal-body');
+        const questionCount = document.getElementById('question-count');
+
+        const toggleModal = (show) => {
+            if (show) {
+                questionsModal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+                loadQuestions();
+            } else {
+                questionsModal.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+        };
+
+        viewQuestionsBtn.addEventListener('click', () => toggleModal(true));
+        closeModalBtn.addEventListener('click', () => toggleModal(false));
+        closeModalOverlay.addEventListener('click', () => toggleModal(false));
+
+        async function loadQuestions() {
+            modalBody.innerHTML = `
+                <div class="flex flex-col items-center justify-center py-20 space-y-4">
+                    <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-[#FA0F00]"></div>
+                    <p class="text-gray-500 font-bold uppercase tracking-widest text-xs">Retrieving Questions...</p>
+                </div>
+            `;
+
+            try {
+                const response = await fetch('http://localhost:3000/get-questions');
+                const questions = await response.json();
+                
+                questionCount.innerText = `${questions.length} QUESTIONS FOUND`;
+
+                if (questions.length === 0) {
+                    modalBody.innerHTML = `
+                        <div class="text-center py-20">
+                            <i data-lucide="inbox" class="w-16 h-16 text-gray-200 mx-auto mb-4"></i>
+                            <p class="text-gray-400 font-bold uppercase tracking-widest text-sm">No questions submitted yet.</p>
+                        </div>
+                    `;
+                } else {
+                    modalBody.innerHTML = questions.map(q => `
+                        <div class="mb-8 last:mb-0 bg-gray-50 p-6 rounded-sm border-l-4 border-[#FA0F00]">
+                            <div class="flex justify-between items-start mb-4">
+                                <div>
+                                    <h4 class="font-black text-lg">${q.name}</h4>
+                                    <p class="text-[#FA0F00] text-xs font-bold uppercase tracking-widest">${q.topic}</p>
+                                </div>
+                                <span class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">${q.timestamp}</span>
+                            </div>
+                            <p class="text-gray-700 leading-relaxed italic border-t border-gray-200 pt-4 mt-2">"${q.question}"</p>
+                        </div>
+                    `).join('');
+                }
+                lucide.createIcons();
+            } catch (error) {
+                console.error('Error fetching questions:', error);
+                modalBody.innerHTML = `
+                    <div class="text-center py-20">
+                        <i data-lucide="alert-circle" class="w-16 h-16 text-orange-400 mx-auto mb-4"></i>
+                        <p class="text-gray-400 font-bold uppercase tracking-widest text-sm">Error connecting to server. Is server.js running?</p>
+                    </div>
+                `;
+                lucide.createIcons();
+            }
+        }
+    </script>
+</body>
+</html>

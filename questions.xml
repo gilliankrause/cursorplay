@@ -1,0 +1,59 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <Worksheet ss:Name="Questions">
+  <Table id="EmployeeTable">
+   <Row ss:StyleID="Header">
+    <Cell><Data ss:Type="String">Name</Data></Cell>
+    <Cell><Data ss:Type="String">Email</Data></Cell>
+    <Cell><Data ss:Type="String">Topic</Data></Cell>
+    <Cell><Data ss:Type="String">Question</Data></Cell>
+    <Cell><Data ss:Type="String">Timestamp</Data></Cell>
+   </Row>
+  
+   <Row>
+    <Cell><Data ss:Type="String">Gillian</Data></Cell>
+    <Cell><Data ss:Type="String">gk@gmail.com</Data></Cell>
+    <Cell><Data ss:Type="String">Market Trends 2026</Data></Cell>
+    <Cell><Data ss:Type="String">sss</Data></Cell>
+    <Cell><Data ss:Type="String">2026-01-20, 2:11:03 p.m.</Data></Cell>
+   </Row>
+  
+   <Row>
+    <Cell><Data ss:Type="String">Joe</Data></Cell>
+    <Cell><Data ss:Type="String">joe@gmail.com</Data></Cell>
+    <Cell><Data ss:Type="String">Market Trends 2026</Data></Cell>
+    <Cell><Data ss:Type="String">test</Data></Cell>
+    <Cell><Data ss:Type="String">2026-01-20, 2:18:14 p.m.</Data></Cell>
+   </Row>
+  
+   <Row>
+    <Cell><Data ss:Type="String">test</Data></Cell>
+    <Cell><Data ss:Type="String">g@gmail.com</Data></Cell>
+    <Cell><Data ss:Type="String">Market Trends 2026</Data></Cell>
+    <Cell><Data ss:Type="String">hey hey </Data></Cell>
+    <Cell><Data ss:Type="String">2026-01-20, 2:19:55 p.m.</Data></Cell>
+   </Row>
+  
+   <Row>
+    <Cell><Data ss:Type="String">test again</Data></Cell>
+    <Cell><Data ss:Type="String">abc@def.com</Data></Cell>
+    <Cell><Data ss:Type="String">Teamwork &amp; Collaboration</Data></Cell>
+    <Cell><Data ss:Type="String">let&apos;s work together</Data></Cell>
+    <Cell><Data ss:Type="String">2026-01-20, 2:20:18 p.m.</Data></Cell>
+   </Row>
+  
+   <Row>
+    <Cell><Data ss:Type="String">bob</Data></Cell>
+    <Cell><Data ss:Type="String">bib@bop.com</Data></Cell>
+    <Cell><Data ss:Type="String">Agentic Web Design</Data></Cell>
+    <Cell><Data ss:Type="String">help</Data></Cell>
+    <Cell><Data ss:Type="String">2026-01-20, 2:21:03 p.m.</Data></Cell>
+   </Row>
+  </Table>
+ </Worksheet>
+</Workbook>
